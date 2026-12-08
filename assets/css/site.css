@@ -472,3 +472,8 @@ a.ccard:hover b{color:var(--tide)}
   :where(main, footer) :where(h1, h2, h3, h4, h5, h6, p, li, dd, dt, figcaption, label, blockquote, small, b, strong) { overflow-wrap: break-word; }
   :where(main) :where(a[class*="btn"], button) { max-width: 100%; white-space: normal; }
 }
+
+/* Stories: one card only (client, 23 Nov) - centred at reading width; italic line under the heading */
+.tgrid.one{grid-template-columns:minmax(0,1fr);max-width:760px;margin-inline:auto}
+.head .head-sub{font:italic 400 1.3rem/1.35 var(--display);color:var(--deep);margin:0 0 14px}
+#stories .head h2,.head .head-sub{text-wrap:balance}
